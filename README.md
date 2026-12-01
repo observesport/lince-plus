@@ -14,6 +14,10 @@ LINCE PLUS is academic research software. It originated in the doctoral research
 - **Consejo COLEF** (the Spanish general council of the official colleges of physical education and sport graduates): LINCE PLUS was part of its digital competences training programme.
   - Programme page: https://www.consejo-colef.es/competencias-digitales
 - **University degrees**: LINCE PLUS is used as course content in physical activity and sport sciences degrees, including at INEFC, the Universidad de La Rioja and the Universidade de Vigo.
+- **Research programmes**: LINCE PLUS was developed with the support of the following publicly funded programmes, as acknowledged in the [2022 Behavior Research Methods article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170632/):
+  - Spanish government coordinated project *New approach of research in physical activity and sport from mixed methods perspective* (NARPAS_MM) [SPGC201800X098742CV0], through its subprojects [PGC2018-098742-B-C31] and [PGC2018-098742-B-C33] (2019-2021), funded by the Ministry of Science, Innovation and Universities, the State Research Agency and the European Regional Development Fund.
+  - Generalitat de Catalunya research group *Research group and innovation in designs (GRID). Technology and multimedia and digital application to observational designs* [2017 SGR 1405].
+  - The Institut Nacional d'Educació Física de Catalunya (INEFC).
 - **Research**: the software is described in the peer-reviewed articles listed under [Article Citation](#article-citation), co-authored with INEFC and UB researchers.
 
 ## Article Citation
