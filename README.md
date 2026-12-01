@@ -2,6 +2,24 @@
 
 Lince plus is a project under development created by Alberto Soto Fernandez.
 
+## Institutional affiliations, research and teaching
+
+LINCE PLUS is academic research software. It originated in the doctoral research of Alberto Soto Fernandez and is developed with researchers from the Institut Nacional d'Educació Física de Catalunya (INEFC) and the Universitat de Barcelona (UB).
+
+- **INEFC, GRCEIB research group**: LINCE PLUS is a project of the group, which publishes the official project page and tutorials and links to this repository's releases as the download location.
+  - Project page: https://inefc-grceib.cat/lince-plus-project-eng/ (also in [Catalan](https://inefc-grceib.cat/lince-plus-project/) and [Spanish](https://inefc-grceib.cat/lince-plus-project-cas/))
+  - Tutorials: https://inefc-grceib.cat/tutorials-lince-plus/
+- **Universitat de Barcelona (IL3-UB, Institut de Formació Contínua)**: LINCE PLUS is taught in the microcredential on tactical and technical analysis in sport with LINCE PLUS and Kinovea.
+  - Course page: https://www.il3.ub.edu/ca/microcredencials-control-analisi-tactica-tecnica-esport-mitjansant-lince-plus-kinovea
+- **Consejo COLEF** (the Spanish general council of the official colleges of physical education and sport graduates): LINCE PLUS was part of its digital competences training programme.
+  - Programme page: https://www.consejo-colef.es/competencias-digitales
+- **University degrees**: LINCE PLUS is used as course content in physical activity and sport sciences degrees, including at INEFC, the Universidad de La Rioja and the Universidade de Vigo.
+- **Research programmes**: LINCE PLUS was developed with the support of the following publicly funded programmes, as acknowledged in the [2022 Behavior Research Methods article](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170632/):
+  - Spanish government coordinated project *New approach of research in physical activity and sport from mixed methods perspective* (NARPAS_MM) [SPGC201800X098742CV0], through its subprojects [PGC2018-098742-B-C31] and [PGC2018-098742-B-C33] (2019-2021), funded by the Ministry of Science, Innovation and Universities, the State Research Agency and the European Regional Development Fund.
+  - Generalitat de Catalunya research group *Research group and innovation in designs (GRID). Technology and multimedia and digital application to observational designs* [2017 SGR 1405].
+  - The Institut Nacional d'Educació Física de Catalunya (INEFC).
+- **Research**: the software is described in the peer-reviewed articles listed under [Article Citation](#article-citation), co-authored with INEFC and UB researchers.
+
 ## Article Citation
 
 Please, if any use or scientific research is done through this application, cite us to improve
