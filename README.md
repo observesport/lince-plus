@@ -2,6 +2,20 @@
 
 Lince plus is a project under development created by Alberto Soto Fernandez.
 
+## Institutional affiliations, research and teaching
+
+LINCE PLUS is academic research software. It originated in the doctoral research of Alberto Soto Fernandez and is developed with researchers from the Institut Nacional d'Educació Física de Catalunya (INEFC) and the Universitat de Barcelona (UB).
+
+- **INEFC, GRCEIB research group**: LINCE PLUS is a project of the group, which publishes the official project page and tutorials and links to this repository's releases as the download location.
+  - Project page: https://inefc-grceib.cat/lince-plus-project-eng/ (also in [Catalan](https://inefc-grceib.cat/lince-plus-project/) and [Spanish](https://inefc-grceib.cat/lince-plus-project-cas/))
+  - Tutorials: https://inefc-grceib.cat/tutorials-lince-plus/
+- **Universitat de Barcelona (IL3-UB, Institut de Formació Contínua)**: LINCE PLUS is taught in the microcredential on tactical and technical analysis in sport with LINCE PLUS and Kinovea.
+  - Course page: https://www.il3.ub.edu/ca/microcredencials-control-analisi-tactica-tecnica-esport-mitjansant-lince-plus-kinovea
+- **Consejo COLEF** (the Spanish general council of the official colleges of physical education and sport graduates): LINCE PLUS was part of its digital competences training programme.
+  - Programme page: https://www.consejo-colef.es/competencias-digitales
+- **University degrees**: LINCE PLUS is used as course content in physical activity and sport sciences degrees, including at INEFC, the Universidad de La Rioja and the Universidade de Vigo.
+- **Research**: the software is described in the peer-reviewed articles listed under [Article Citation](#article-citation), co-authored with INEFC and UB researchers.
+
 ## Article Citation
 
 Please, if any use or scientific research is done through this application, cite us to improve
