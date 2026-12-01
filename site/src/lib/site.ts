@@ -58,7 +58,8 @@ export const INSTALLERS: Installer[] = [
   },
 ].map((i) => ({ ...i, url: `${downloadBase}/${i.file}` }));
 
-export const LEGACY_LINCE_URL = `${REPO_URL}/raw/master/docs/Lince_1.4.exe`;
+// Pinned to the v4.2.0 tag: the file was removed from the tree after that release.
+export const LEGACY_LINCE_URL = `${REPO_URL}/raw/v4.2.0/docs/Lince_1.4.exe`;
 
 /** Prefix an absolute site path with the configured base (`/lince-plus`). */
 export function href(path: string): string {
